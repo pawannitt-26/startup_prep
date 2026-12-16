@@ -1,0 +1,28 @@
+.DS_Store
+*.swp
+*~
+
+# Go
+work/**/bin/
+work/**/vendor/
+work/**/*.test
+work/**/*.exe
+work/**/coverage.out
+
+# C++
+work/**/build/
+work/**/*.o
+work/**/*.a
+work/**/*.out
+work/**/*.dSYM/
+
+# Python
+work/**/__pycache__/
+work/**/.venv/
+work/**/*.pyc
+work/**/.pytest_cache/
+
+# Secrets / local env
+.env
+.env.*
+*.pem
